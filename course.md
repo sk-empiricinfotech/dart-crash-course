@@ -54,7 +54,7 @@ The biggest reason to learn Dart today is **Flutter** — Google's UI framework 
 
 ### Installing Dart
 
-** Install Flutter (includes Dart):**
+**Install Flutter (includes Dart):**
 If you plan to use Flutter, installing Flutter automatically includes the Dart SDK.
 
 ---
