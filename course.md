@@ -54,16 +54,8 @@ The biggest reason to learn Dart today is **Flutter** — Google's UI framework 
 
 ### Installing Dart
 
-**Option 1 — Install Dart SDK directly:**
-1. Visit [dart.dev/get-dart](https://dart.dev/get-dart)
-2. Follow the steps for your OS (Windows, macOS, Linux)
-3. Verify installation: `dart --version`
-
-**Option 2 — Install Flutter (includes Dart):**
+** Install Flutter (includes Dart):**
 If you plan to use Flutter, installing Flutter automatically includes the Dart SDK.
-
-**Option 3 — Try Online:**
-Use [DartPad](https://dartpad.dev) — a free browser-based Dart editor. No installation needed. Great for practicing.
 
 ---
 
@@ -1539,7 +1531,7 @@ Future<void> main() async {
 
 ---
 
-## 12. Summary & Next Steps
+## 12. Summary
 
 ### What You've Learned
 
@@ -1554,43 +1546,6 @@ Future<void> main() async {
 | Async | `Future`, `async/await`, `Stream` for async workflows |
 | Error Handling | `try/catch`, `throw`, custom exceptions |
 | Best Practices | Clean naming, small functions, organized files |
-
----
-
-### Next Steps
-
-#### 🚀 Path 1 — Mobile & Desktop Development with Flutter
-
-Flutter is the #1 reason to learn Dart. With Flutter, you use Dart to build apps for Android, iOS, Web, and Desktop from a single codebase.
-
-- **Start here:** [flutter.dev/learn](https://flutter.dev/learn)
-- **Learn:** Widgets, State Management (Provider, Riverpod, Bloc), Navigation, REST APIs
-- **Build:** A weather app, a todo app, or a social feed
-
-#### 🌐 Path 2 — Backend Development with Dart
-
-Dart can power servers using frameworks like **Shelf** or **Dart Frog**.
-
-- **Start here:** [pub.dev/packages/shelf](https://pub.dev/packages/shelf)
-- **Learn:** HTTP servers, REST APIs, database connections (PostgreSQL, SQLite)
-- **Build:** A REST API for your Flutter app
-
-#### 📦 Path 3 — CLI Tools & Automation
-
-Write powerful command-line tools and scripts with Dart.
-
-- **Learn:** `dart:io`, argument parsing with `args` package, file I/O
-- **Build:** Automated report generators, file processors, build tools
-
----
-
-### Recommended Resources
-
-- 📖 [Official Dart Documentation](https://dart.dev/guides)
-- 🛝 [DartPad — Online Playground](https://dartpad.dev)
-- 📦 [pub.dev — Dart Packages](https://pub.dev)
-- 🎓 [Dart Codelabs](https://dart.dev/codelabs)
-- 💬 [Flutter/Dart Community on Reddit](https://reddit.com/r/FlutterDev)
 
 ---
 
